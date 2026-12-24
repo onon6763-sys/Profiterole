@@ -1,0 +1,6 @@
+{
+  "name": "Profiterole Patisserie",
+  "description": "Luxury patisserie showcase for Profiterole Patisserie in Sydney, featuring Halal-certified bestselling cakes, postcode pickup and delivery checker, and six Sydney boutiques.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
